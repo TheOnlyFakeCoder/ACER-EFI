@@ -1744,7 +1744,7 @@
 				<key>boot-args</key>
 				<string>-v debug=0x100 keepsyms=1 -vi2c-force-polling</string>
 				<key>csr-active-config</key>
-				<data>AwoAAA==</data>
+				<data>fwoAAA==</data>
 				<key>prev-lang:kbd</key>
 				<data></data>
 				<key>run-efi-updater</key>
